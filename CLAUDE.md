@@ -1,6 +1,6 @@
 # Regras do kit
 
-Kit público `inematds/negocio-no-chatgpt`. Autor e committer: `inematds <inematds@gmail.com>`.
+Kit público `linnoff88-dev/negocio-no-chatgpt`. Autor e committer: `linnoff88-dev <linnoff88-dev@gmail.com>`.
 
 - Nome do método: "ficha do negócio para a IA". Código e saídas em português do Brasil.
 - Python 3, somente biblioteca padrêo, sem pip.

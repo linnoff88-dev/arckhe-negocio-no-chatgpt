@@ -1,6 +1,6 @@
 # negocio-no-chatgpt — ficha del negocio para la IA
 
-[![Tu negocio en ChatGPT](guia/assets/banner-es.jpg)](https://inematds.github.io/negocio-no-chatgpt/guia/es/)
+[![Tu negocio en ChatGPT](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,7 +14,7 @@ Desde el 10/11/2026, ChatGPT tiene, en fase de prueba, un registro oficial para 
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/negocio-no-chatgpt/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
 
 ## La función y Brasil
 
@@ -22,14 +22,14 @@ Guía completa (landing + paso a paso): **https://inematds.github.io/negocio-no-
 
 **Brasil:** las tiendas físicas y los restaurantes solo pueden reclamar fichas existentes en Estados Unidos. Los negocios en línea pueden intentarlo; depende de las verificaciones de OpenAI. Business Agent todavía es solo para comercios electrónicos y servicios en línea elegibles en Estados Unidos. No se ha publicado una lista de países. Registrarse no garantiza ventas ni posicionamiento.
 
-Kit público de INEMA, pequeño, en Python 3 y solo con la biblioteca estándar: sin pip ni cuenta de API.
+Kit público de ARCKHÉ, pequeño, en Python 3 y solo con la biblioteca estándar: sin pip ni cuenta de API.
 
 ## Instalación
 
-Ten Python 3 instalado (Git es opcional: puedes [descargar el ZIP](https://github.com/inematds/negocio-no-chatgpt/archive/refs/heads/main.zip)). No hay dependencias que instalar. **En Windows, reemplaza `python3` por `py`** en todos los comandos.
+Ten Python 3 instalado (Git es opcional: puedes [descargar el ZIP](https://github.com/linnoff88-dev/negocio-no-chatgpt/archive/refs/heads/main.zip)). No hay dependencias que instalar. **En Windows, reemplaza `python3` por `py`** en todos los comandos.
 
 ```bash
-git clone https://github.com/inematds/negocio-no-chatgpt
+git clone https://github.com/linnoff88-dev/negocio-no-chatgpt
 cd negocio-no-chatgpt
 ```
 
@@ -102,13 +102,13 @@ python3 testes/run.py
 
 Las pruebas bloquean las conexiones de red y cubren la generación, la validación, los horarios, el HTML, robots.txt, los límites de lectura y las redirecciones con respuestas simuladas.
 
-Guía completa: https://inematds.github.io/negocio-no-chatgpt/guia/es/
+Guía completa: https://linnoff88-dev.github.io/arckhe-/guia/es/
 
 ## Kits complementarios
 
-- [sitio que vende](https://inematds.github.io/site-que-vende/guia/)
-- [atención de leads](https://inematds.github.io/atende-leads/guia/)
+- [sitio que vende](https://linnoff88-dev.github.io/arckhe-/guia/)
+- [atención de leads](https://linnoff88-dev.github.io/arckhe-/guia/)
 
-Licencia MIT, 2026 INEMA. Versión 1.0.0.
+Licencia MIT, 2026 ARCKHÉ. Versión 1.0.0.
 
-**gratis en inema.club, directamente en internet**
+**gratis en ARCKHÉ AI, directamente en internet**

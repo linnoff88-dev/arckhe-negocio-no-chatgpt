@@ -6,7 +6,7 @@
 </div>
 
 
-[![Seu negêÂ³cio no ChatGPT](guia/assets/banner.jpg)](https://inematds.github.io/negocio-no-chatgpt/guia/)
+[![Seu negêÂ³cio no ChatGPT](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
@@ -20,7 +20,7 @@ Desde 10/11/2026 o ChatGPT tem, em teste, um cadastro oficial para negêÂ³ci
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/negocio-no-chatgpt/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 ## O recurso e o Brasil
 
@@ -28,14 +28,14 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/negocio-no
 
 **Brasil:** lojas fêÂ­sicas e restaurantes ainda sêÂ³ podem reivindicar fichas existentes nos EUA. NegêÂ³cios online podem tentar; depende das checagens da OpenAI. O Business Agent ainda êÂ© sêÂ³ para e-commerce e serviêÂ§os online elegêÂ­veis nos EUA. NêÂ£o hêÂ¡ lista de paêÂ­ses publicada. Cadastro nêÂ£o garante vendas ou posiêÂ§êÂ£o.
 
-Kit pêÂºblico INEMA, pequeno, em Python 3, sêÂ³ com biblioteca padrêÂ£o: sem pip, sem conta de API.
+Kit pêÂºblico ARCKHÉ, pequeno, em Python 3, sêÂ³ com biblioteca padrêÂ£o: sem pip, sem conta de API.
 
 ## InstalaêÂ§êÂ£o
 
-Tenha Python 3 instalado (Git êÂ© opcional: dêÂ¡ para [baixar o ZIP](https://github.com/inematds/negocio-no-chatgpt/archive/refs/heads/main.zip)). NêÂ£o hêÂ¡ dependêÂªncias para instalar. **No Windows, troque `python3` por `py`** em todos os comandos.
+Tenha Python 3 instalado (Git êÂ© opcional: dêÂ¡ para [baixar o ZIP](https://github.com/linnoff88-dev/negocio-no-chatgpt/archive/refs/heads/main.zip)). NêÂ£o hêÂ¡ dependêÂªncias para instalar. **No Windows, troque `python3` por `py`** em todos os comandos.
 
 ```bash
-git clone https://github.com/inematds/negocio-no-chatgpt
+git clone https://github.com/linnoff88-dev/negocio-no-chatgpt
 cd negocio-no-chatgpt
 ```
 
@@ -108,16 +108,16 @@ python3 testes/run.py
 
 Os testes bloqueiam conexêÂµes de rede e cobrem geraêÂ§êÂ£o, validaêÂ§êÂ£o, horêÂ¡rios, HTML, robots.txt, limites de leitura e redirecionamento com respostas simuladas.
 
-Guia completo: https://inematds.github.io/negocio-no-chatgpt/guia/
+Guia completo: https://linnoff88-dev.github.io/arckhe-/guia/
 
 ## Kits que combinam
 
-- [site que vende](https://inematds.github.io/site-que-vende/guia/)
-- [atendimento de leads](https://inematds.github.io/atende-leads/guia/)
+- [site que vende](https://linnoff88-dev.github.io/arckhe-/guia/)
+- [atendimento de leads](https://linnoff88-dev.github.io/arckhe-/guia/)
 
-LicenêÂ§a MIT, 2026 INEMA. VersêÂ£o 1.0.0.
+LicenêÂ§a MIT, 2026 ARCKHÉ. VersêÂ£o 1.0.0.
 
-**grêÂ¡tis no inema.club, direto na internet**
+**grêÂ¡tis no ARCKHÉ AI, direto na internet**
 
 ---
 
