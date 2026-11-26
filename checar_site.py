@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Checagem de leitura do site, sem promessa de posição."""
+"""Checagem de leitura do site, sem promessa de posiçêo."""
 import argparse
 from html.parser import HTMLParser
 import json
@@ -11,7 +11,7 @@ import urllib.request
 
 PESOS = {'acesso': 30, 'jsonld': 20, 'metadados': 15, 'contato': 20, 'texto': 10, 'llms': 5}
 LIMITE = 2 * 1024 * 1024
-AVISO = 'Isso deixa o site fácil de ler para a IA. Não garante posição: quem escolhe o que aparecer é o ChatGPT.'
+AVISO = 'Isso deixa o site fácil de ler para a IA. Nêo garante posiçêo: quem escolhe o que aparecer é o ChatGPT.'
 TIPOS_NEGOCIO = {'Organization', 'LocalBusiness', 'Store', 'Restaurant', 'Bakery', 'FoodEstablishment', 'ProfessionalService', 'MedicalBusiness', 'Dentist', 'LegalService', 'AutoRepair', 'AutomotiveBusiness', 'HealthAndBeautyBusiness', 'BeautySalon', 'HairSalon', 'HomeAndConstructionBusiness', 'Plumber', 'Electrician', 'LodgingBusiness', 'Hotel', 'ShoppingCenter', 'SportsActivityLocation', 'TravelAgency', 'RealEstateAgent', 'FinancialService', 'AccountingService', 'CafeOrCoffeeShop', 'OnlineStore', 'ClothingStore', 'GroceryStore', 'HardwareStore', 'PetStore', 'Pharmacy', 'Florist', 'BookStore', 'ComputerStore', 'FurnitureStore', 'ElectronicsStore'}
 
 
@@ -102,7 +102,7 @@ def nos(valor):
 
 
 def constante_invalida(valor):
-    raise ValueError(f"Constante fora do padrão JSON: {valor}")
+    raise ValueError(f"Constante fora do padrêo JSON: {valor}")
 
 
 def avaliar(html, robots='', llms='', caminho='/', erros_aux=None):
@@ -123,15 +123,15 @@ def avaliar(html, robots='', llms='', caminho='/', erros_aux=None):
     erros_aux = erros_aux or {}
     livre = permite(robots, 'OAI-SearchBot', caminho)
     noindex = any('noindex' in p.metas.get(k, '').lower().split(',') or re.search(r'\bnoindex\b', p.metas.get(k, ''), re.I) for k in ('robots', 'oai-searchbot'))
-    motivo = 'OAI-SearchBot bloqueado nesta página: o robô de busca da OpenAI não pode entrar. No robots.txt, deixe estas duas linhas\n    User-agent: OAI-SearchBot\n    Allow: /\n  e apague o Disallow que barra esta página. A mudança leva cerca de 24 h para valer.'
+    motivo = 'OAI-SearchBot bloqueado nesta página: o robô de busca da OpenAI nêo pode entrar. No robots.txt, deixe estas duas linhas\n    User-agent: OAI-SearchBot\n    Allow: /\n  e apague o Disallow que barra esta página. A mudança leva cerca de 24 h para valer.'
     if 'robots' in erros_aux:
-        motivo = 'Não foi possível conferir robots.txt: ' + erros_aux['robots'] + '. Confira o acesso e rode novamente.'
+        motivo = 'Nêo foi possível conferir robots.txt: ' + erros_aux['robots'] + '. Confira o acesso e rode novamente.'
     elif noindex:
-        motivo = 'Meta robots noindex na página. Remova noindex se deseja permitir indexação.' + (' OAI-SearchBot também está bloqueado no robots.txt.' if not livre else '')
+        motivo = 'Meta robots noindex na página. Remova noindex se deseja permitir indexaçêo.' + (' OAI-SearchBot também está bloqueado no robots.txt.' if not livre else '')
     item('acesso', livre and not noindex and 'robots' not in erros_aux, 'OAI-SearchBot liberado nesta página; sem meta noindex.', motivo)
     for agente in ('GPTBot', 'ChatGPT-User'):
-        estado = 'não conferido' if 'robots' in erros_aux else ('liberado' if permite(robots, agente, caminho) else 'bloqueado')
-        info.append(f'{agente}: {estado} no robots.txt para esta página.' + (' Treino: bloquear NÃO tira da busca; sem desconto de pontos.' if agente == 'GPTBot' else ' Acesso solicitado pela pessoa; informativo, sem desconto de pontos.'))
+        estado = 'nêo conferido' if 'robots' in erros_aux else ('liberado' if permite(robots, agente, caminho) else 'bloqueado')
+        info.append(f'{agente}: {estado} no robots.txt para esta página.' + (' Treino: bloquear NêO tira da busca; sem desconto de pontos.' if agente == 'GPTBot' else ' Acesso solicitado pela pessoa; informativo, sem desconto de pontos.'))
     objetos, valido = [], bool(p.blocos)
     for bloco in p.blocos:
         try:
@@ -141,15 +141,15 @@ def avaliar(html, robots='', llms='', caminho='/', erros_aux=None):
     negocio = any(any(str(t).rsplit('/', 1)[-1] in TIPOS_NEGOCIO for t in (n.get('@type', []) if isinstance(n.get('@type'), list) else [n.get('@type')])) for n in objetos)
     item('jsonld', valido and negocio, 'JSON-LD válido com tipo de negócio.', 'Inclua JSON-LD válido com @type de negócio (Organization, LocalBusiness, Store ou Restaurant); use jsonld.html da ficha.')
     titulo, descricao = ' '.join(''.join(p.titulos).split()), p.metas.get('description', '').strip()
-    item('metadados', 10 <= len(titulo) <= 70 and 50 <= len(descricao) <= 160, 'Título e descrição dentro dos tamanhos recomendados pelo kit.', f'Ajuste <title> para 10–70 caracteres (atual: {len(titulo)}) e meta description para 50–160 (atual: {len(descricao)}).')
+    item('metadados', 10 <= len(titulo) <= 70 and 50 <= len(descricao) <= 160, 'Título e descriçêo dentro dos tamanhos recomendados pelo kit.', f'Ajuste <title> para 10–70 caracteres (atual: {len(titulo)}) e meta description para 50–160 (atual: {len(descricao)}).')
     contato = bool(re.search(r'\b[^\s<>@]+@[^\s<>@]+\.[a-zA-Z]{2,}\b|(?<!\d)(?:\+55\s*)?\(?[1-9]\d\)?[\s.-]*\d{4,5}[\s.-]*\d{4}(?!\d)', texto))
     cidades = [str(n['addressLocality']).strip() for n in objetos if n.get('addressLocality')]
     local = bool(re.search(r'\b\d{5}-?\d{3}\b', texto) or any(c and c.casefold() in texto.casefold() for c in cidades) or re.search(r'\b(?:cidade|município)\s*:\s*[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ -]+', texto, re.I) or re.search(r'\b[A-ZÀ-Ý][a-zà-ÿ]+(?: [A-Za-zÀ-ÿ]+){0,3}\s*/\s*[A-Z]{2}\b', texto))
-    item('contato', contato and local, 'Contato e localização legíveis no texto da página.', 'Escreva telefone com DDD ou e-mail e localização no texto visível (ex.: Cidade: Joinville, Joinville/SC ou CEP). Cidade só no JSON-LD não basta.')
+    item('contato', contato and local, 'Contato e localizaçêo legíveis no texto da página.', 'Escreva telefone com DDD ou e-mail e localizaçêo no texto visível (ex.: Cidade: Joinville, Joinville/SC ou CEP). Cidade só no JSON-LD nêo basta.')
     palavras = len(re.findall(r'\b[\wÀ-ÿ]+\b', texto))
-    item('texto', palavras >= 150, f'Texto visível: {palavras} palavras (mínimo do kit: 150).', f'Publique pelo menos 150 palavras úteis no HTML visível; encontradas {palavras}. Não dependa só de JavaScript, imagens ou texto oculto.')
-    item('llms', bool(llms.strip()) and 'llms' not in erros_aux, 'llms.txt presente: opcional, sem garantia de efeito.', 'llms.txt é opcional (5 pontos), sem garantia de efeito. Se quiser, crie um resumo textual do site.' + (' Não foi possível conferir: ' + erros_aux['llms'] if 'llms' in erros_aux else ''))
-    info.append('A nota é uma heurística do kit, não uma avaliação do ChatGPT. CSS externo, renderização por JS e liberação de IPs pelo servidor/CDN não são verificados.')
+    item('texto', palavras >= 150, f'Texto visível: {palavras} palavras (mínimo do kit: 150).', f'Publique pelo menos 150 palavras úteis no HTML visível; encontradas {palavras}. Nêo dependa só de JavaScript, imagens ou texto oculto.')
+    item('llms', bool(llms.strip()) and 'llms' not in erros_aux, 'llms.txt presente: opcional, sem garantia de efeito.', 'llms.txt é opcional (5 pontos), sem garantia de efeito. Se quiser, crie um resumo textual do site.' + (' Nêo foi possível conferir: ' + erros_aux['llms'] if 'llms' in erros_aux else ''))
+    info.append('A nota é uma heurística do kit, nêo uma avaliaçêo do ChatGPT. CSS externo, renderizaçêo por JS e liberaçêo de IPs pelo servidor/CDN nêo sêo verificados.')
     return {'metodo': 'ficha do negócio para a IA', 'nota': nota, 'ok': ok, 'corrigir': corrigir, 'informacoes': info, 'aviso': AVISO}
 
 
@@ -177,7 +177,7 @@ def buscar(url):
             raise OSError('Conteúdo excede 2 MB.')
         dados = resposta.read(LIMITE)
         if len(dados) == LIMITE:
-            raise OSError('Conteúdo atingiu o limite de 2 MB; análise cancelada para não usar conteúdo truncado.')
+            raise OSError('Conteúdo atingiu o limite de 2 MB; análise cancelada para nêo usar conteúdo truncado.')
         charset = resposta.headers.get_content_charset() or 'utf-8'
         return dados.decode(charset, errors='replace'), resposta.geturl()
 
@@ -218,7 +218,7 @@ def checar(alvo, robots=None, llms=None):
             except FileNotFoundError:
                 auxiliares[nome] = ''
                 if explicito:
-                    erros[nome] = 'Arquivo indicado não existe'
+                    erros[nome] = 'Arquivo indicado nêo existe'
             except OSError as erro:
                 auxiliares[nome], erros[nome] = '', str(erro)
     return avaliar(html, auxiliares['robots'], auxiliares['llms'], caminho, erros)
@@ -234,7 +234,7 @@ def main(argv=None):
     try:
         resultado = checar(args.alvo, args.robots, args.llms)
     except (OSError, ValueError, LookupError) as erro:
-        resultado = {'erro': f'Não foi possível ler: {erro}', 'aviso': AVISO}
+        resultado = {'erro': f'Nêo foi possível ler: {erro}', 'aviso': AVISO}
         print(json.dumps(resultado, ensure_ascii=False) if args.json else resultado['erro'] + '\n' + AVISO)
         return 2
     if args.json:

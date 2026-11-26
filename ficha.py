@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ficha do negócio para a IA: geração local, somente biblioteca padrão."""
+"""Ficha do negócio para a IA: geraçêo local, somente biblioteca padrêo."""
 import argparse
 import json
 from pathlib import Path
@@ -53,7 +53,7 @@ def validar(d):
     for chave, _ in PERGUNTAS:
         if chave == 'produtos_servicos':
             if chave in d and (not isinstance(d[chave], list) or not all(isinstance(x, str) and x.strip() for x in d[chave])):
-                erros.append('produtos_servicos deve ser uma lista de textos não vazios.')
+                erros.append('produtos_servicos deve ser uma lista de textos nêo vazios.')
         elif chave in d and not isinstance(d[chave], str):
             erros.append(f'{chave} deve ser texto.')
     if erros:
@@ -121,18 +121,18 @@ def gerar(d, pasta):
         longa.append(f"Horário: {d['horario']}.")
     if d.get('faixa_preco'):
         longa.append(f"Preços: {d['faixa_preco']}.")
-    linhas = ['# ficha do negócio para a IA', '', '## Descrição curta', curta, '', '## Descrição longa', ' '.join(longa), '', '## O que vende']
-    linhas += ['- ' + p for p in d.get('produtos_servicos', [])] or ['Não informado.']
+    linhas = ['# ficha do negócio para a IA', '', '## Descriçêo curta', curta, '', '## Descriçêo longa', ' '.join(longa), '', '## O que vende']
+    linhas += ['- ' + p for p in d.get('produtos_servicos', [])] or ['Nêo informado.']
     for titulo, chaves in [('Onde', ('endereco', 'bairro', 'cidade', 'estado', 'area_atendida')), ('Contato', ('telefone', 'whatsapp', 'email', 'site')), ('Horário', ('horario',)), ('Preço', ('faixa_preco',)), ('Pagamento', ('pagamento',)), ('Entrega e retirada', ('entrega_retirada',))]:
         linhas += ['', '## ' + titulo] + [f'{rotulos[k]}: {d[k]}' for k in chaves if d.get(k)]
     linhas += ['', '## Perguntas frequentes']
     for p in d.get('perguntas_frequentes', []):
         linhas += ['', '### ' + p['pergunta'], p['resposta']]
     (pasta / 'ficha.md').write_text('\n'.join(linhas) + '\n', encoding='utf-8')
-    checklist = ['# Checklist — ficha do negócio para a IA', '', '- Revise os dados: publique apenas informações reais do seu negócio.', '- ficha.md: copie os trechos no Sobre do site, nos perfis e nos campos correspondentes do Business Hub, se elegível. Veja CADASTRO.md na raiz do kit.', '- jsonld.html: cole o bloco no <head> do site e mantenha os mesmos dados visíveis na página.', '- jsonld.json: versão JSON pura para conferir ou usar na integração do seu site.', '- Libere OAI-SearchBot no robots.txt. A mudança leva cerca de 24 h para valer na busca.', '- Rode: python3 checar_site.py caminho/do/site.html', '- Brasil: lojas físicas e restaurantes só podem reivindicar fichas existentes nos EUA. Negócio online pode tentar; depende das checagens. Business Agent ainda só EUA.', '- JSON-LD e llms.txt não têm efeito em posição confirmado. llms.txt é opcional.']
+    checklist = ['# Checklist — ficha do negócio para a IA', '', '- Revise os dados: publique apenas informações reais do seu negócio.', '- ficha.md: copie os trechos no Sobre do site, nos perfis e nos campos correspondentes do Business Hub, se elegível. Veja CADASTRO.md na raiz do kit.', '- jsonld.html: cole o bloco no <head> do site e mantenha os mesmos dados visíveis na página.', '- jsonld.json: versêo JSON pura para conferir ou usar na integraçêo do seu site.', '- Libere OAI-SearchBot no robots.txt. A mudança leva cerca de 24 h para valer na busca.', '- Rode: python3 checar_site.py caminho/do/site.html', '- Brasil: lojas físicas e restaurantes só podem reivindicar fichas existentes nos EUA. Negócio online pode tentar; depende das checagens. Business Agent ainda só EUA.', '- JSON-LD e llms.txt nêo têm efeito em posiçêo confirmado. llms.txt é opcional.']
     if not horarios:
-        checklist += ['- ATENÇÃO: horário ausente ou não convertido; openingHours foi omitido. Mantenha o horário visível e tente o formato seg-sex 9h-18h, sáb 9h-13h.']
-    checklist += ['', 'Isso deixa o site fácil de ler para a IA. Não garante posição: quem escolhe o que aparecer é o ChatGPT.']
+        checklist += ['- ATENÇêO: horário ausente ou nêo convertido; openingHours foi omitido. Mantenha o horário visível e tente o formato seg-sex 9h-18h, sáb 9h-13h.']
+    checklist += ['', 'Isso deixa o site fácil de ler para a IA. Nêo garante posiçêo: quem escolhe o que aparecer é o ChatGPT.']
     (pasta / 'checklist.md').write_text('\n'.join(checklist) + '\n', encoding='utf-8')
     return documento
 
@@ -147,7 +147,7 @@ SINONIMOS_TIPO = {
 
 
 def normalizar_tipo(texto):
-    """Aceita a opção escrita, o número (1–5) ou um sinônimo comum ("padaria" → loja física). None se não reconhecer."""
+    """Aceita a opçêo escrita, o número (1–5) ou um sinônimo comum ("padaria" → loja física). None se nêo reconhecer."""
     t = simples(texto).strip()
     for tipo, nomes in SINONIMOS_TIPO.items():
         if t == simples(tipo) or t in nomes:
@@ -156,7 +156,7 @@ def normalizar_tipo(texto):
 
 
 def erro_do_campo(chave, valor):
-    """Confere uma resposta na hora (modo interativo), para não perder tudo no fim."""
+    """Confere uma resposta na hora (modo interativo), para nêo perder tudo no fim."""
     if chave in ('nome', 'o_que_vende') and not valor:
         return 'Esta resposta é obrigatória.'
     if chave == 'tipo':
@@ -171,7 +171,7 @@ def erro_do_campo(chave, valor):
 
 
 def interativo():
-    print('ficha do negócio para a IA — deixe em branco o que não se aplica.')
+    print('ficha do negócio para a IA — deixe em branco o que nêo se aplica.')
     d = {}
     for chave, pergunta in PERGUNTAS:
         if chave == 'tipo':
@@ -204,7 +204,7 @@ def main():
         d = json.loads(Path(args.de).read_text(encoding='utf-8')) if args.de else interativo()
         gerar(d, args.saida)
     except (OSError, ValueError, EOFError) as erro:
-        print(f'Não foi possível gerar a ficha: {erro}')
+        print(f'Nêo foi possível gerar a ficha: {erro}')
         return 2
     print(f'ficha do negócio para a IA gerada em {args.saida}/')
     print('Arquivos: ficha.md, jsonld.html, jsonld.json, checklist.md')

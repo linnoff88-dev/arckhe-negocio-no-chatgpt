@@ -48,7 +48,7 @@ class Testes(unittest.TestCase):
         self.assertEqual(obj['@graph'][0]['@type'], 'Store')
 
     def test_interativo_repete_tipo_errado_sem_perder_respostas(self):
-        respostas = iter(['Padaria X', 'Pães', 'nave espacial', 'padaria', 'Pão', 'Joinville', '', 'SC', '', '',
+        respostas = iter(['Padaria X', 'Pêes', 'nave espacial', 'padaria', 'Pêo', 'Joinville', '', 'SC', '', '',
                           '(47) 0000-0000', '', 'sem-arroba', 'x@exemplo.com.br', '', '', '', '', '', ''])
         saida = io.StringIO()
         with patch('builtins.input', lambda _='': next(respostas)), redirect_stdout(saida):
@@ -77,7 +77,7 @@ class Testes(unittest.TestCase):
 
     def test_descricao_curta_limite(self):
         _, arquivos = self.gerar(dict(BASE, o_que_vende='Produto ' * 100))
-        curta = arquivos['ficha.md'].split('## Descrição curta\n')[1].split('\n')[0]
+        curta = arquivos['ficha.md'].split('## Descriçêo curta\n')[1].split('\n')[0]
         self.assertLessEqual(len(curta), 300)
 
     def test_online_sem_endereco(self):
@@ -111,7 +111,7 @@ class Testes(unittest.TestCase):
         self.assertEqual(d['perguntas_frequentes'][0]['resposta'], 'Sim, exemplo.')
 
     def test_modo_arquivo_nao_pergunta(self):
-        with tempfile.TemporaryDirectory() as pasta, patch.object(sys, 'argv', ['ficha.py', '--de', str(RAIZ / 'exemplos/padaria/respostas.json'), '--saida', pasta]), patch('builtins.input', side_effect=AssertionError('Não perguntar')), redirect_stdout(io.StringIO()):
+        with tempfile.TemporaryDirectory() as pasta, patch.object(sys, 'argv', ['ficha.py', '--de', str(RAIZ / 'exemplos/padaria/respostas.json'), '--saida', pasta]), patch('builtins.input', side_effect=AssertionError('Nêo perguntar')), redirect_stdout(io.StringIO()):
             self.assertEqual(ficha.main(), 0)
             self.assertTrue((Path(pasta) / 'ficha.md').is_file())
 
@@ -170,8 +170,8 @@ class Testes(unittest.TestCase):
 
     def test_erro_robots_nao_libera(self):
         r = site.avaliar(BOM, erros_aux={'robots': 'HTTP 503'})
-        self.assertIn('Não foi possível conferir robots.txt', ' '.join(r['corrigir']))
-        self.assertIn('não conferido', ' '.join(r['informacoes']))
+        self.assertIn('Nêo foi possível conferir robots.txt', ' '.join(r['corrigir']))
+        self.assertIn('nêo conferido', ' '.join(r['informacoes']))
 
     def test_cli_json(self):
         saida = io.StringIO()
@@ -274,7 +274,7 @@ for i, (tipo, esperado) in enumerate(ficha.TIPOS.items()):
         self.assertEqual(self.gerar(dict(BASE, tipo=tipo))[0]['@graph'][0]['@type'], esperado)
     setattr(Testes, f'test_tipo_{i+1:02}', teste)
 
-for i, alteracao in enumerate([{'nome': ''}, {'o_que_vende': ''}, {'tipo': ''}, {'tipo': 'outro'}, {'cidade': '', 'site': ''}, {'telefone': '0000-0000'}, {'email': 'sem-arroba'}, {'site': 'www.exemplo.com.br'}, {'whatsapp': 'abc'}, {'perguntas_frequentes': [{'pergunta': 'X', 'resposta': ''}]}, {'perguntas_frequentes': [{'pergunta': 'X', 'resposta': 'Y'}] * 6}, {'produtos_servicos': 'Pão'}, {'nome': 12}, {'site': 'https://'}]):
+for i, alteracao in enumerate([{'nome': ''}, {'o_que_vende': ''}, {'tipo': ''}, {'tipo': 'outro'}, {'cidade': '', 'site': ''}, {'telefone': '0000-0000'}, {'email': 'sem-arroba'}, {'site': 'www.exemplo.com.br'}, {'whatsapp': 'abc'}, {'perguntas_frequentes': [{'pergunta': 'X', 'resposta': ''}]}, {'perguntas_frequentes': [{'pergunta': 'X', 'resposta': 'Y'}] * 6}, {'produtos_servicos': 'Pêo'}, {'nome': 12}, {'site': 'https://'}]):
     def teste(self, alteracao=alteracao):
         with self.assertRaises(ValueError):
             ficha.validar(dict(BASE, **alteracao))

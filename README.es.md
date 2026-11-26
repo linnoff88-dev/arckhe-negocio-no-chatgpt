@@ -75,8 +75,8 @@ ficha do negócio para a IA — nota: 100/100
 OK
 - OAI-SearchBot liberado nesta página; sem meta noindex.
 - JSON-LD válido com tipo de negócio.
-- Título e descrição dentro dos tamanhos recomendados pelo kit.
-- Contato e localização legíveis no texto da página.
+- Título e descriçêo dentro dos tamanhos recomendados pelo kit.
+- Contato e localizaçêo legíveis no texto da página.
 - Texto visível: 198 palavras (mínimo do kit: 150).
 - llms.txt presente: opcional, sem garantia de efeito.
 
