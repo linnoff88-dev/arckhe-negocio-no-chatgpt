@@ -1,6 +1,6 @@
 # negocio-no-chatgpt — business profile for AI
 
-[![Your business on ChatGPT](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![Your business on ChatGPT](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-negocio-no-chatgpt/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,7 +14,7 @@ Since November 10, 2026, ChatGPT has offered an official business listing in bet
 
 ## 📖 User guide
 
-Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-negocio-no-chatgpt/guia/en/**
 
 ## The feature and Brazil
 
@@ -29,7 +29,7 @@ A free, public ARCKHÉ toolkit, built in Python 3 using only the standard librar
 Install Python 3 (Git is optional: you can [download the ZIP](https://github.com/linnoff88-dev/arckhe-negocio-no-chatgpt/archive/refs/heads/main.zip)). There are no dependencies to install. **On Windows, replace `python3` with `py`** in all commands.
 
 ```bash
-git clone https://github.com/linnoff88-dev/negocio-no-chatgpt
+git clone https://github.com/linnoff88-dev/arckhe-negocio-no-chatgpt
 cd negocio-no-chatgpt
 ```
 
@@ -102,12 +102,12 @@ python3 testes/run.py
 
 The tests block network connections and cover generation, validation, hours, HTML, robots.txt, read limits, and redirects with simulated responses.
 
-Complete guide: https://linnoff88-dev.github.io/arckhe-/guia/en/
+Complete guide: https://linnoff88-dev.github.io/arckhe-negocio-no-chatgpt/guia/en/
 
 ## Related toolkits
 
-- [website that sells](https://linnoff88-dev.github.io/arckhe-/guia/)
-- [lead support](https://linnoff88-dev.github.io/arckhe-/guia/)
+- [website that sells](https://linnoff88-dev.github.io/arckhe-negocio-no-chatgpt/guia/)
+- [lead support](https://linnoff88-dev.github.io/arckhe-negocio-no-chatgpt/guia/)
 
 MIT License, 2026 ARCKHÉ. Version 1.0.0.
 

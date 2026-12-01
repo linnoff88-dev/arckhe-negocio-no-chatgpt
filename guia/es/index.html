@@ -5,25 +5,26 @@
      hrefs do seletor ../ e ../es/ (ou ../en/), e imagens assets/ -> ../assets/. -->
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tu negocio en ChatGPT — ficha del negocio para la IA (kit gratis)</title>
 <meta name="description" content="Kit gratis (negocio-no-chatgpt): crea la ficha del negocio para la IA (texto + bloque de datos schema.org), revisa el sitio con el verificador (puntuación de 0 a 100) y consulta el paso a paso para registrarte en Business Hub de ChatGPT, solo con lo que OpenAI confirmó.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-negocio-no-chatgpt/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-negocio-no-chatgpt/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-negocio-no-chatgpt/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -54,7 +55,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   nav .links a.sec{white-space:nowrap}
   @media(max-width:1300px){nav .links{gap:14px;font-size:.86rem}}
@@ -91,7 +92,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -261,7 +262,7 @@
     <a class="sec" href="#tecnico">Kit (técnico)</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/negocio-no-chatgpt" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-negocio-no-chatgpt" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -274,17 +275,17 @@
       <p class="lead">ChatGPT acaba de abrir un registro de negocios, y su buscador ya responde «¿dónde hay una buena panadería cerca de aquí?». Si tu sitio bloquea el robot de búsqueda de OpenAI, queda fuera de las respuestas; si esconde el teléfono en una imagen o no indica la ciudad, resulta difícil de leer. La <strong>ficha del negocio para la IA</strong> deja tu negocio listo para que la IA lo lea, y el verificador muestra qué corregir en el sitio.</p>
       <div class="cta">
         <a class="btn" href="#video">Entiéndelo en 2 minutos</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/negocio-no-chatgpt" target="_blank" rel="noopener">Archivos del kit (GitHub)</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-negocio-no-chatgpt" target="_blank" rel="noopener">Archivos del kit (GitHub)</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="Tu negocio en ChatGPT: haz que la IA vea lo que vendes"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Tu negocio en ChatGPT: haz que la IA vea lo que vendes"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">En resumen</span>
   <p>Desde el 10/11/2026, ChatGPT tiene, en fase de prueba, un registro oficial para negocios. Pero en Brasil las tiendas físicas y los restaurantes todavía no pueden registrarse, y aun quienes pueden hacerlo solo aparecen si la IA entiende el negocio. <strong>negocio-no-chatgpt</strong> es un kit gratis para dueños de negocios que quieren que la IA los encuentre: prepara la <strong>ficha del negocio para la IA</strong> (el texto listo y el bloque de datos que se agrega al sitio) y califica tu sitio con una lista de lo que debes corregir. También incluye el paso a paso del registro, solo con lo que OpenAI ha confirmado. Solo necesitas una computadora con Python, un programa gratis que ejecuta los dos archivos del kit (las instrucciones de instalación están en la parte técnica).</p>
-  <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Tu negocio en ChatGPT: qué cambió, quién ya puede registrarse, tu ficha lista, sitio legible para la IA, calificación de tu sitio, paso a paso del registro" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Tu negocio en ChatGPT: qué cambió, quién ya puede registrarse, tu ficha lista, sitio legible para la IA, calificación de tu sitio, paso a paso del registro" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
 
 <section id="video"><div class="wrap">
@@ -362,8 +363,8 @@ Isso deixa o site fácil de ler para a IA. Nêo garante posiçêo: quem escolhe 
   <div class="phase"><div class="tag">4</div><div class="d"><strong>Pasa el sitio por el verificador</strong><span>Te da la calificación y la lista de lo que falta. Corrige y vuelve a ejecutarlo.</span></div></div>
   <div class="phase"><div class="tag">5</div><div class="d"><strong>Regístralo cuando puedas</strong><span>Tienda en línea o servicio en línea: inténtalo hoy en Business Hub. Tienda física y restaurante en Brasil: la ficha ya queda lista para cuando abra. <a href="#cadastro">los pasos ↓</a></span></div></div>
   <div class="grid g2" style="margin-top:22px">
-    <a class="caso-cta" href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener"><b>¿Todavía no tienes un buen sitio?</b><span>El kit “sitio que vende” te ayuda a crear uno.</span></a>
-    <a class="caso-cta" href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener"><b>Ya llegaron los clientes. ¿Y ahora?</b><span>El kit “atiende leads” te ayuda a responder a quienes llegan.</span></a>
+    <a class="caso-cta" href="https://linnoff88-dev.github.io/arckhe-negocio-no-chatgpt/guia/" target="_blank" rel="noopener"><b>¿Todavía no tienes un buen sitio?</b><span>El kit “sitio que vende” te ayuda a crear uno.</span></a>
+    <a class="caso-cta" href="https://linnoff88-dev.github.io/arckhe-negocio-no-chatgpt/guia/" target="_blank" rel="noopener"><b>Ya llegaron los clientes. ¿Y ahora?</b><span>El kit “atiende leads” te ayuda a responder a quienes llegan.</span></a>
   </div>
 </div></section>
 <div id="tecnico" class="techhead"><div class="wrap">
@@ -404,7 +405,7 @@ Isso deixa o site fácil de ler para a IA. Nêo garante posiçêo: quem escolhe 
     <div class="card"><h3>🖥️ Abrir la terminal</h3><p><strong>Windows:</strong> presiona la tecla Windows, escribe <code>cmd</code> y presiona Enter (se abre el Símbolo del sistema). <strong>Mac:</strong> presiona Cmd + Espacio, escribe <code>Terminal</code> y presiona Enter. <strong>Linux:</strong> Ctrl + Alt + T.</p></div>
     <div class="card"><h3>🐍 Python 3</h3><p><strong>Windows:</strong> instálalo desde el sitio python.org (marca “Add python.exe to PATH”) o desde Microsoft Store. Mac y Linux suelen tenerlo ya instalado. Comprueba:</p><pre><span class="k">python3 --version</span>
 <span class="c"># en Windows: py --version</span></pre></div>
-    <div class="card"><h3>📦 El kit</h3><p><a href="https://github.com/linnoff88-dev/arckhe-negocio-no-chatgpt/archive/refs/heads/main.zip">Descarga el ZIP</a> y extráelo (clic derecho → Extraer todo). En la terminal, escribe <code>cd</code> y un espacio, <strong>arrastra la carpeta</strong> <code>negocio-no-chatgpt-main</code> que contiene el archivo <code>ficha.py</code> (a veces Windows crea una carpeta dentro de otra con el mismo nombre: usa la de adentro) hasta la ventana y presiona Enter. Si usas git:</p><pre><span class="k">git clone https://github.com/linnoff88-dev/negocio-no-chatgpt</span>
+    <div class="card"><h3>📦 El kit</h3><p><a href="https://github.com/linnoff88-dev/arckhe-negocio-no-chatgpt/archive/refs/heads/main.zip">Descarga el ZIP</a> y extráelo (clic derecho → Extraer todo). En la terminal, escribe <code>cd</code> y un espacio, <strong>arrastra la carpeta</strong> <code>negocio-no-chatgpt-main</code> que contiene el archivo <code>ficha.py</code> (a veces Windows crea una carpeta dentro de otra con el mismo nombre: usa la de adentro) hasta la ventana y presiona Enter. Si usas git:</p><pre><span class="k">git clone https://github.com/linnoff88-dev/arckhe-negocio-no-chatgpt</span>
 <span class="k">cd negocio-no-chatgpt</span></pre></div>
   </div>
 </div></section>
@@ -491,7 +492,7 @@ Isso deixa o site fácil de ler para a IA. Nêo garante posiçêo: quem escolhe 
   <div class="wrap">
     <div class="pill">Python 3</div><div class="pill">schema.org</div><div class="pill">sin cuenta</div><div class="pill">gratis</div>
     <p style="margin-top:18px">Ficha del negocio para la IA · kit negocio-no-chatgpt ·
-      <a href="https://github.com/linnoff88-dev/negocio-no-chatgpt">linnoff88-dev/negocio-no-chatgpt</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-negocio-no-chatgpt">linnoff88-dev/negocio-no-chatgpt</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a> · gratis, directo en internet</p>
   </div>
 </footer>

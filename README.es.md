@@ -1,6 +1,6 @@
 # negocio-no-chatgpt — ficha del negocio para la IA
 
-[![Tu negocio en ChatGPT](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![Tu negocio en ChatGPT](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-negocio-no-chatgpt/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,7 +14,7 @@ Desde el 10/11/2026, ChatGPT tiene, en fase de prueba, un registro oficial para 
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-negocio-no-chatgpt/guia/es/**
 
 ## La función y Brasil
 
@@ -29,7 +29,7 @@ Kit público de ARCKHÉ, pequeño, en Python 3 y solo con la biblioteca estánda
 Ten Python 3 instalado (Git es opcional: puedes [descargar el ZIP](https://github.com/linnoff88-dev/arckhe-negocio-no-chatgpt/archive/refs/heads/main.zip)). No hay dependencias que instalar. **En Windows, reemplaza `python3` por `py`** en todos los comandos.
 
 ```bash
-git clone https://github.com/linnoff88-dev/negocio-no-chatgpt
+git clone https://github.com/linnoff88-dev/arckhe-negocio-no-chatgpt
 cd negocio-no-chatgpt
 ```
 
@@ -102,12 +102,12 @@ python3 testes/run.py
 
 Las pruebas bloquean las conexiones de red y cubren la generación, la validación, los horarios, el HTML, robots.txt, los límites de lectura y las redirecciones con respuestas simuladas.
 
-Guía completa: https://linnoff88-dev.github.io/arckhe-/guia/es/
+Guía completa: https://linnoff88-dev.github.io/arckhe-negocio-no-chatgpt/guia/es/
 
 ## Kits complementarios
 
-- [sitio que vende](https://linnoff88-dev.github.io/arckhe-/guia/)
-- [atención de leads](https://linnoff88-dev.github.io/arckhe-/guia/)
+- [sitio que vende](https://linnoff88-dev.github.io/arckhe-negocio-no-chatgpt/guia/)
+- [atención de leads](https://linnoff88-dev.github.io/arckhe-negocio-no-chatgpt/guia/)
 
 Licencia MIT, 2026 ARCKHÉ. Versión 1.0.0.
 
