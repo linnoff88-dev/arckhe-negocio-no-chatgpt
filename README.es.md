@@ -26,7 +26,7 @@ Kit público de ARCKHÉ, pequeño, en Python 3 y solo con la biblioteca estánda
 
 ## Instalación
 
-Ten Python 3 instalado (Git es opcional: puedes [descargar el ZIP](https://github.com/linnoff88-dev/negocio-no-chatgpt/archive/refs/heads/main.zip)). No hay dependencias que instalar. **En Windows, reemplaza `python3` por `py`** en todos los comandos.
+Ten Python 3 instalado (Git es opcional: puedes [descargar el ZIP](https://github.com/linnoff88-dev/arckhe-negocio-no-chatgpt/archive/refs/heads/main.zip)). No hay dependencias que instalar. **En Windows, reemplaza `python3` por `py`** en todos los comandos.
 
 ```bash
 git clone https://github.com/linnoff88-dev/negocio-no-chatgpt

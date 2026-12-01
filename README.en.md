@@ -26,7 +26,7 @@ A free, public ARCKHÉ toolkit, built in Python 3 using only the standard librar
 
 ## Installation
 
-Install Python 3 (Git is optional: you can [download the ZIP](https://github.com/linnoff88-dev/negocio-no-chatgpt/archive/refs/heads/main.zip)). There are no dependencies to install. **On Windows, replace `python3` with `py`** in all commands.
+Install Python 3 (Git is optional: you can [download the ZIP](https://github.com/linnoff88-dev/arckhe-negocio-no-chatgpt/archive/refs/heads/main.zip)). There are no dependencies to install. **On Windows, replace `python3` with `py`** in all commands.
 
 ```bash
 git clone https://github.com/linnoff88-dev/negocio-no-chatgpt

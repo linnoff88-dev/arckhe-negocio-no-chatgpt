@@ -1,8 +1,8 @@
 ï»¿# negocio-no-chatgpt ê¢â¬â ficha do negêÂ³cio para a IA
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -32,7 +32,7 @@ Kit pêÂºblico ARCKHÉ, pequeno, em Python 3, sêÂ³ com biblioteca padr�
 
 ## InstalaêÂ§êÂ£o
 
-Tenha Python 3 instalado (Git êÂ© opcional: dêÂ¡ para [baixar o ZIP](https://github.com/linnoff88-dev/negocio-no-chatgpt/archive/refs/heads/main.zip)). NêÂ£o hêÂ¡ dependêÂªncias para instalar. **No Windows, troque `python3` por `py`** em todos os comandos.
+Tenha Python 3 instalado (Git êÂ© opcional: dêÂ¡ para [baixar o ZIP](https://github.com/linnoff88-dev/arckhe-negocio-no-chatgpt/archive/refs/heads/main.zip)). NêÂ£o hêÂ¡ dependêÂªncias para instalar. **No Windows, troque `python3` por `py`** em todos os comandos.
 
 ```bash
 git clone https://github.com/linnoff88-dev/negocio-no-chatgpt
@@ -122,6 +122,6 @@ LicenêÂ§a MIT, 2026 ARCKHÉ. VersêÂ£o 1.0.0.
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
