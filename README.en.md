@@ -1,6 +1,6 @@
 # negocio-no-chatgpt — business profile for AI
 
-[![Your business on ChatGPT](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-negocio-no-chatgpt/guia/en/)
+[![Your business on ChatGPT](https://linnoff88-dev.github.io/arckhe-negocio-no-chatgpt/guia/)](https://linnoff88-dev.github.io/arckhe-negocio-no-chatgpt/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
