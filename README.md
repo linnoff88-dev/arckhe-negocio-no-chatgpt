@@ -111,4 +111,4 @@ Guia completo: https://linnoff88-dev.github.io/arckhe-negocio-no-chatgpt/guia/
 
 Licença MIT, 2026 ARCKHÉ AI. Versão 1.0.0.
 
-**grátis no https://linnoff88-dev.github.io/arckhe-negocio-no-chatgpt, direto na internet**
+**grátis no https://linnoff88-dev.github.io/arckhe-negocio-no-chatgpt,/ direto na internet**
